@@ -1,0 +1,13 @@
+{
+  "name": "aichat",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts"
+  },
+  "dependencies": {
+    "@openrouter/sdk": "^0.2.9",
+    "hono": "^4.10.8"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}

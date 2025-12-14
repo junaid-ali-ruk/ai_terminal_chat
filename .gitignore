@@ -1,0 +1,5 @@
+# deps
+node_modules/
+/chat_history.jsonl
+/post.md
+/.env
